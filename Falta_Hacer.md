@@ -9,3 +9,4 @@
 *  Adiccionar sistema de denuncia de usuarios.
 *  Adiccionar reportes de bugs.
 *  Hablar con potenciales futuros tecnicos.
+*  Sistema de recibo
